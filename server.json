@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.STOA-company/quantus-cloud",
+  "title": "Quantus Cloud",
+  "description": "Korean & US stock backtesting, financial/factor data, and human-confirmed order cards via OAuth.",
+  "version": "0.4.2",
+  "websiteUrl": "https://www.quantus.kr/mcp",
+  "repository": {
+    "url": "https://github.com/STOA-company/quantus-plugins",
+    "source": "github",
+    "id": "1441957407"
+  },
+  "icons": [
+    {
+      "src": "https://www.quantus.kr/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vibe-api.quantus.kr/mcp/cloud"
+    }
+  ]
+}
