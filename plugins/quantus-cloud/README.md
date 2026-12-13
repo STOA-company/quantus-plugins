@@ -1,5 +1,7 @@
 # Quantus Cloud
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stoa-company-quantus-plugins-8be04328/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stoa-company-quantus-plugins-8be04328)
+
 Quantus Cloud connects Claude Code, Claude and Codex to your Quantus account through one remote MCP server, `quantus-cloud` (`https://vibe-api.quantus.kr/mcp/cloud`). Sign in once in the browser (OAuth). No key is stored in any plugin file.
 
 What you can ask in plain words:
