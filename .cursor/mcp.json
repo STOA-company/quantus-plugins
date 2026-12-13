@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "quantus-cloud": {
+      "url": "https://vibe-api.quantus.kr/mcp/cloud"
+    }
+  }
+}
