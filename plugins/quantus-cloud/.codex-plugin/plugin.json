@@ -1,7 +1,7 @@
 {
   "name": "quantus-cloud",
-  "version": "0.4.2",
-  "description": "Test stock ideas on real Korean and US data and turn an order sentence into a confirm card. Orders go out only after you press confirm on the Quantus screen; they are then placed in your own brokerage account (Korea Investment & Securities or DB Securities) through the official brokerage API you connected in Quantus. Cloud instance tools (rent an instance to upload and run your own code) appear once Quantus Cloud opens to customers.",
+  "version": "0.5.0",
+  "description": "Rent a Quantus Cloud instance for your own quant and systematic-trading code. Backtest your rule on real Korean and US data, deploy the code to your own instance, and follow its status, logs and order records from chat. Every deploy, update, rollback or stop shows a preview first and runs only after you confirm.",
   "author": {
     "name": "Quantus",
     "email": "info@quantus.kr",
@@ -13,35 +13,35 @@
   "keywords": [
     "quantus",
     "quantus-cloud",
-    "backtest",
-    "korean-stocks",
     "cloud-instance",
+    "backtest",
+    "quant",
     "mcp"
   ],
   "skills": "./skills/",
   "mcpServers": "./codex.mcp.json",
   "interface": {
     "displayName": "Quantus Cloud",
-    "shortDescription": "Backtests, data, order cards",
-    "longDescription": "Sign in to Quantus once. Test a stock-picking idea over the longest period the data covers, look at Korean and US stock data, and turn an order sentence into a confirm card. Orders go out only after you press confirm on the Quantus screen; they are then placed in your own brokerage account (Korea Investment & Securities or DB Securities) through the official brokerage API you connected in Quantus. Cloud instance tools (rent an instance, upload your code, start, read logs and status, stop) appear once Quantus Cloud opens to customers. Past backtest results do not guarantee future returns, and Quantus does not give investment advice.",
+    "shortDescription": "Rent an instance for your quant code",
+    "longDescription": "Sign in to Quantus once. Backtest a rule over the longest period the data covers, look at Korean and US stock data, then deploy your own code to a Quantus Cloud instance and follow its status, logs and order records. Every deploy, update, rollback or stop shows a preview first and runs only after you confirm. Past backtest results do not guarantee future returns, and Quantus does not give investment advice.",
     "developerName": "Quantus Technologies",
     "category": "Finance",
     "capabilities": [
+      "Rent a Quantus Cloud instance for your own code",
+      "Deploy, update, roll back and stop your instance",
       "Backtest",
-      "Read market data",
-      "Create order confirm cards",
-      "Rent Quantus Cloud instances for your own code (once Quantus Cloud opens)"
+      "Read market data"
     ],
     "websiteURL": "https://www.quantus.kr",
     "supportURL": "https://www.quantus.kr/ko/support",
     "privacyPolicyURL": "https://stoa-investment.notion.site/21861431004880568c23d62d5421b2c5",
     "termsOfServiceURL": "https://www.quantus.kr/ko/terms",
     "defaultPrompt": [
-      "Backtest Samsung Electronics over the longest period.",
-      "Show me the financial snapshot of NVDA.",
-      "Make a confirm card to buy 1 share of Samsung Electronics."
+      "Backtest my rule over the longest period, then deploy it to a Quantus Cloud instance.",
+      "Show the status and latest logs of my Quantus Cloud instance.",
+      "Stop my Quantus Cloud instance and keep its open orders."
     ],
-    "composerIcon": "./assets/icon.png",
-    "logo": "./assets/icon.png"
+    "composerIcon": "./.claude-plugin/icon.png",
+    "logo": "./.claude-plugin/icon.png"
   }
 }
