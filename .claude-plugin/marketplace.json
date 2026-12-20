@@ -3,12 +3,12 @@
   "owner": {
     "name": "Quantus"
   },
-  "description": "Quantus Cloud for Claude Code.",
+  "description": "Explore Korean and US stock data and run historical backtests.",
   "plugins": [
     {
       "name": "quantus-cloud",
       "source": "./plugins/quantus-cloud",
-      "description": "Rent a Quantus Cloud instance for your code when rentals are available. Check instance status and logs, explore Korean and US stock data, and run historical backtests."
+      "description": "Explore Korean and US stock data and run historical backtests. The optional instance rental feature will be enabled when the rental service opens."
     }
   ]
 }

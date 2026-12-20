@@ -2,7 +2,7 @@
   "name": "quantus-cloud",
   "displayName": "Quantus Cloud",
   "version": "0.5.0",
-  "description": "Rent a Quantus Cloud instance for your code when rentals are available. Check instance status and logs, explore Korean and US stock data, and run historical backtests.",
+  "description": "Explore Korean and US stock data and run historical backtests. The optional instance rental feature will be enabled when the rental service opens.",
   "author": {
     "name": "Quantus",
     "email": "info@quantus.kr",

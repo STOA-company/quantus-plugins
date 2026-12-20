@@ -5,16 +5,17 @@
 
 ## 한국어
 
-퀀터스 OAuth로 로그인하면 계정별 인스턴스와 데이터 접근 권한을 확인합니다. 서버 주소는 `https://vibe-api.quantus.kr/mcp/cloud`입니다.
+퀀터스 OAuth로 로그인하면 본인 계정의 데이터 및 백테스트 접근 권한을 확인합니다. 서버 주소는 `https://vibe-api.quantus.kr/mcp/cloud`입니다.
 
 ### Claude Code
     /plugin marketplace add STOA-company/quantus-plugins
     /plugin install quantus-cloud@quantus
 
 그다음 `/mcp` → quantus-cloud → 인증(브라우저에서 퀀터스 로그인 한 번). 이제 이렇게 말해 보세요.
-- «지금 인스턴스를 빌릴 수 있어?» 대여 기능이 열리기 전에는 이용할 수 없다고 안내합니다.
-- «내 인스턴스의 상태를 보여 줘»
+- «엔비디아 재무 지표를 보여 줘»
 - «삼성전자 가장 긴 기간으로 백테스트»
+
+인스턴스 대여는 서비스 오픈 시 활성화되는 선택 기능입니다.
 
 ### Codex
     codex plugin marketplace add STOA-company/quantus-plugins

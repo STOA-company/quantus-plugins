@@ -1,10 +1,12 @@
 # Quantus Cloud
 
-Ask “Can I rent a Quantus Cloud instance?” in Claude Code or Codex. When rentals open, you can upload your own code, start it, check logs and status, and stop the instance. You can also explore Korean and US stock data and backtest an idea over the available history.
+Explore Korean and US stock data and run historical backtests. Try “Backtest Samsung Electronics over the longest available period” or “Show me NVDA’s financial snapshot.”
 
-퀀터스 클라우드 인스턴스 대여가 열리면 내 코드를 올리고 실행한 뒤 상태와 로그를 확인하고 인스턴스를 멈출 수 있습니다. 국내·미국 주식 데이터 조회와 백테스트도 지원합니다. 과거 성과는 미래 결과와 다를 수 있습니다.
+The optional instance rental feature will be enabled when the rental service opens.
 
-Quantus OAuth connects requests to your account so the service can check your access to instances and data.
+한국·미국 주식 데이터를 조회하고 과거 백테스트를 실행할 수 있습니다. 과거 성과는 미래 결과와 다를 수 있습니다. 인스턴스 대여는 서비스 오픈 시 활성화되는 선택 기능입니다.
+
+Quantus uses OAuth only to verify your account’s access to Quantus data and backtests.
 
 ## Install
 
