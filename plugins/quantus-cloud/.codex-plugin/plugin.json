@@ -1,7 +1,7 @@
 {
   "name": "quantus-cloud",
-  "version": "0.4.2",
-  "description": "Test stock ideas on real Korean and US data and turn an order sentence into a confirm card. Orders go out only after you press confirm on the Quantus screen; they are then placed in your own brokerage account (Korea Investment & Securities or DB Securities) through the official brokerage API you connected in Quantus. Cloud instance tools (rent an instance to upload and run your own code) appear once Quantus Cloud opens to customers.",
+  "version": "0.5.0",
+  "description": "Explore Korean and US stock data and run historical backtests. The optional instance rental feature will be enabled when the rental service opens.",
   "author": {
     "name": "Quantus",
     "email": "info@quantus.kr",
@@ -22,15 +22,14 @@
   "mcpServers": "./codex.mcp.json",
   "interface": {
     "displayName": "Quantus Cloud",
-    "shortDescription": "Backtests, data, order cards",
-    "longDescription": "Sign in to Quantus once. Test a stock-picking idea over the longest period the data covers, look at Korean and US stock data, and turn an order sentence into a confirm card. Orders go out only after you press confirm on the Quantus screen; they are then placed in your own brokerage account (Korea Investment & Securities or DB Securities) through the official brokerage API you connected in Quantus. Cloud instance tools (rent an instance, upload your code, start, read logs and status, stop) appear once Quantus Cloud opens to customers. Past backtest results do not guarantee future returns, and Quantus does not give investment advice.",
+    "shortDescription": "Stock data and backtests",
+    "longDescription": "Explore Korean and US stock data and run historical backtests. The optional instance rental feature will be enabled when the rental service opens.",
     "developerName": "Quantus Technologies",
     "category": "Finance",
     "capabilities": [
-      "Backtest",
       "Read market data",
-      "Create order confirm cards",
-      "Rent Quantus Cloud instances for your own code (once Quantus Cloud opens)"
+      "Backtest",
+      "Manage cloud instances when available"
     ],
     "websiteURL": "https://www.quantus.kr",
     "supportURL": "https://www.quantus.kr/ko/support",
@@ -38,10 +37,7 @@
     "termsOfServiceURL": "https://www.quantus.kr/ko/terms",
     "defaultPrompt": [
       "Backtest Samsung Electronics over the longest period.",
-      "Show me the financial snapshot of NVDA.",
-      "Make a confirm card to buy 1 share of Samsung Electronics."
-    ],
-    "composerIcon": "./assets/icon.png",
-    "logo": "./assets/icon.png"
+      "Show me the financial snapshot of NVDA."
+    ]
   }
 }
