@@ -8,7 +8,7 @@
       "name": "quantus-cloud",
       "source": {
         "source": "local",
-        "path": "./plugins/quantus-cloud"
+        "path": "./plugins/quantus-cloud-codex"
       },
       "policy": {
         "installation": "AVAILABLE",

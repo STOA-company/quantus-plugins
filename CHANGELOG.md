@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.1
+
+- Removed the unlaunched `quantus-instance` cloud rental/code-upload skill and placeholder rental wording so the plugin ships strictly live read-only Korean/US stock data and historical backtest skills.
+- Separated Codex plugin metadata (`plugins/quantus-cloud-codex/`) from the Claude Code directory package (`plugins/quantus-cloud/`) to eliminate cross-vendor packaging bleed.
+
 ## 0.5.0
 
 - Added a skill for instance rental, code uploads, status, logs and stopping an instance when those tools are available.
