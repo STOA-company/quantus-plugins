@@ -2,9 +2,8 @@
 
 Explore Korean and US stock data and run historical backtests. Try “Backtest Samsung Electronics over the longest available period” or “Show me NVDA’s financial snapshot.”
 
-The optional instance rental feature will be enabled when the rental service opens.
 
-한국·미국 주식 데이터를 조회하고 과거 백테스트를 실행할 수 있습니다. 과거 성과는 미래 결과와 다를 수 있습니다. 인스턴스 대여는 서비스 오픈 시 활성화되는 선택 기능입니다.
+한국·미국 주식 데이터를 조회하고 과거 백테스트를 실행할 수 있습니다. 과거 성과는 미래 결과와 다를 수 있습니다.
 
 Quantus uses OAuth only to verify your account’s access to Quantus data and backtests.
 

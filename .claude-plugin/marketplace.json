@@ -8,7 +8,7 @@
     {
       "name": "quantus-cloud",
       "source": "./plugins/quantus-cloud",
-      "description": "Explore Korean and US stock data and run historical backtests. The optional instance rental feature will be enabled when the rental service opens."
+      "description": "Explore Korean and US stock data and run historical backtests through Quantus."
     }
   ]
 }
