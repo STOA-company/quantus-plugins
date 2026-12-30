@@ -15,7 +15,6 @@
 - «엔비디아 재무 지표를 보여 줘»
 - «삼성전자 가장 긴 기간으로 백테스트»
 
-인스턴스 대여는 서비스 오픈 시 활성화되는 선택 기능입니다.
 
 ### Codex
     codex plugin marketplace add STOA-company/quantus-plugins
@@ -28,7 +27,7 @@
     [mcp_servers.quantus-cloud]
     url = "https://vibe-api.quantus.kr/mcp/cloud"
 
-저장 뒤 `codex mcp login quantus-cloud` (OAuth 가 기본). 다른 주소로 붙이려면 플러그인을 깔지 않고(또는 `codex plugin remove quantus-cloud@quantus` 뒤) 위 `url` 을 그 주소로 둔다. 스킬만 쓰려면 `plugins/quantus-cloud/skills/*` 를 `~/.agents/skills/` 로 복사하거나 링크한다.
+저장 뒤 `codex mcp login quantus-cloud` (OAuth 가 기본). 다른 주소로 붙이려면 플러그인을 깔지 않고(또는 `codex plugin remove quantus-cloud@quantus` 뒤) 위 `url` 을 그 주소로 둔다. 스킬만 쓰려면 `plugins/quantus-cloud-codex/skills/*` 를 `~/.agents/skills/` 로 복사하거나 링크한다.
 
 ### claude.ai · Claude 데스크톱 (플러그인 없이 커넥터로)
 설정 › 커넥터 › 사용자 지정 커넥터 추가 › 주소 `https://vibe-api.quantus.kr/mcp/cloud` › 추가 뒤 Connect 로 퀀터스에 로그인한다(Team/Enterprise 는 Owner 가 조직 설정 › 커넥터에서 먼저 추가). 이 길은 MCP 도구만 붙는다 — 스킬은 Claude Code·Codex 플러그인에만 있다. 근거: https://claude.com/docs/connectors/custom/add-unlisted.md
