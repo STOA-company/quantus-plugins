@@ -1,0 +1,12 @@
+{
+  "name": "quantus-cloud",
+  "version": "0.5.1",
+  "description": "Quantus Cloud remote MCP server for Korean (KOSPI, KOSDAQ) and US stock data lookup and historical backtesting.",
+  "mcpServers": {
+    "quantus-cloud": {
+      "httpUrl": "https://vibe-api.quantus.kr/mcp/cloud",
+      "description": "Quantus Cloud remote MCP server (Streamable HTTP + OAuth 2.1): read-only Korean and US stock data, financial and factor screening, and historical backtesting."
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

@@ -25,6 +25,12 @@ codex mcp login quantus-cloud
 
 claude.ai / Claude Desktop (tools only, no skills): Settings › Connectors › Add custom connector › `https://vibe-api.quantus.kr/mcp/cloud`.
 
+Gemini CLI: `gemini extensions install https://github.com/STOA-company/quantus-plugins` (uses `gemini-extension.json` and `GEMINI.md`).
+
+Cursor: [one-click install](https://cursor.com/install-mcp?name=quantus-cloud&config=eyJ1cmwiOiJodHRwczovL3ZpYmUtYXBpLnF1YW50dXMua3IvbWNwL2Nsb3VkIn0%3D) or `.cursor/mcp.json`.
+
+VS Code, generic MCP clients, and MCP Registry metadata: see [install.md](install.md) and [server.json](server.json).
+
 Installed the older `quantus` or `quantus-research` plugin, or added `https://vibe-api.quantus.kr/mcp/research` as a custom connector? Remove it first, then install `quantus-cloud` (otherwise you sign in twice).
 
 More: [docs/INSTALL.md](docs/INSTALL.md) · Web guide: https://www.quantus.kr/ko/mcp
